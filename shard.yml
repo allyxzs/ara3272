@@ -1,0 +1,10 @@
+name: ara3272
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Bladesmithing Stock Keeper — tracks blade steel stock cover, reorder point and order size for a bladesmithing workshop (ARA 3272, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3272:
+    main: src/main.cr
